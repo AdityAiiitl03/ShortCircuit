@@ -22,3 +22,28 @@ To run the project locally:
 1. **Clone the repository:**  
 ```bash
 git clone <your-repo-link>
+
+
+cd server
+npm install
+cd ../client
+npm install
+
+DB_URL=your-mongodb-uri
+NODE_ENV=development
+BASEURI=http://localhost:5000
+
+# In server folder
+npm start
+
+# In client folder
+npm start
+
+
+---
+
+✅ This is **copy-paste ready** for `README.md` in your VS Code.  
+
+
+Contact
+Made with ❤️ by ADITYA SINGH
